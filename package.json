@@ -1,0 +1,19 @@
+{
+  "name": "dihari-proof",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Tamper-evident wage record held on the worker's phone. No server, no account.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "audit": "node scripts/audit.mjs",
+    "build": "node scripts/build.mjs",
+    "dist": "node scripts/build.mjs --dist",
+    "check": "node scripts/build.mjs && node scripts/audit.mjs && node --test",
+    "serve": "node scripts/serve.mjs",
+    "e2e": "python e2e/flow.e2e.py"
+  }
+}

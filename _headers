@@ -1,0 +1,15 @@
+# Netlify / Cloudflare Pages. GitHub Pages cannot set headers, so the same CSP is also in each HTML <meta>.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; require-trusted-types-for 'script'; trusted-types dihari-sw
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+
+# The service worker file must always be re-checked, or phones never learn about a new version.
+/sw.js
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache

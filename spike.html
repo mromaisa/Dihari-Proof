@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Dihari Proof: phone feasibility check</title>
+  <link rel="stylesheet" href="styles/spike.css">
+</head>
+<body>
+  <h1>Feasibility check</h1>
+  <p>Open on the cheapest phone, over HTTPS. Screenshot the result.</p>
+  <ul id="out"></ul>
+  <h2>Live scan test</h2>
+  <p>Show the QR below on one screen, press the button on the phone, point it at the QR.</p>
+  <canvas id="qr" class="qr"></canvas>
+  <video id="video" class="cam" playsinline muted></video>
+  <label class="opt"><input type="checkbox" id="force"> Force the jsQR fallback scanner (tests the path iPhones and old Androids use)</label>
+  <button id="scan" type="button">Scan a QR with the camera</button>
+  <script type="module" src="src/spike.js"></script>
+</body>
+</html>

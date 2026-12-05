@@ -1,0 +1,10 @@
+body { font: 16px/1.4 system-ui, sans-serif; margin: 1rem; }
+ul { list-style: none; padding: 0; }
+li { padding: .5rem; margin: .25rem 0; border-radius: 6px; word-break: break-word; }
+.pass { background: #d9f2d9; }
+.fail { background: #f8d7d7; }
+.warn { background: #fff1c2; }
+.qr { max-width: 100%; height: auto; image-rendering: pixelated; display: block; margin: .5rem 0; }
+.cam { width: 100%; max-width: 480px; background: #000; display: block; margin: .5rem 0; }
+button { font: inherit; padding: .75rem 1rem; }
+.opt { display: block; margin: .5rem 0; }

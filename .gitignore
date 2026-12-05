@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+dist/
+coverage/
+# secrets: nothing in this project needs one, but never commit any
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+keys/
+secrets/
+# editor / OS / logs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.zip
